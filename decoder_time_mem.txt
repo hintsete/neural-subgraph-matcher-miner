@@ -1,0 +1,257 @@
+2025-12-09 13:35:15,997 - INFO - Ensured directory exists: plots
+2025-12-09 13:35:15,998 - INFO - Ensured directory exists: plots/cluster
+2025-12-09 13:35:15,998 - INFO - Ensured directory exists: results
+2025-12-09 13:35:16,000 - INFO - Using dataset: graph.pkl
+2025-12-09 13:35:16,000 - INFO - Graph type: directed
+2025-12-09 13:35:23,875 - INFO - Using NetworkX directed graph with 1088092 nodes and 3083796 edges
+2025-12-09 13:35:28,568 - INFO - Sample edge attributes:
+2025-12-09 13:35:28,568 - INFO -   0 -> 1 (type: road_connection)
+2025-12-09 13:35:28,568 - INFO -   0 -> 6309 (type: road_connection)
+2025-12-09 13:35:28,568 - INFO -   0 -> 6353 (type: road_connection)
+2025-12-09 13:35:28,568 - INFO - 
+Starting pattern mining...
+2025-12-09 13:35:28,568 - INFO - Ensured directory exists: plots
+2025-12-09 13:35:28,568 - INFO - Ensured directory exists: plots/cluster
+2025-12-09 13:35:28,568 - INFO - Ensured directory exists: results
+2025-12-09 13:35:28,575 - INFO - 1 graphs
+2025-12-09 13:35:28,575 - INFO - Search strategy: greedy
+2025-12-09 13:35:28,575 - INFO - Graph type: directed
+  0%|          | 0/100 [00:00<?, ?it/s]  5%|▌         | 5/100 [00:00<00:01, 49.02it/s] 12%|█▏        | 12/100 [00:00<00:01, 52.94it/s] 19%|█▉        | 19/100 [00:00<00:01, 56.28it/s] 26%|██▌       | 26/100 [00:00<00:01, 58.75it/s] 33%|███▎      | 33/100 [00:00<00:01, 60.83it/s] 40%|████      | 40/100 [00:00<00:00, 62.12it/s] 47%|████▋     | 47/100 [00:00<00:00, 63.22it/s] 54%|█████▍    | 54/100 [00:00<00:00, 64.05it/s] 61%|██████    | 61/100 [00:00<00:00, 64.53it/s] 68%|██████▊   | 68/100 [00:01<00:00, 64.96it/s] 75%|███████▌  | 75/100 [00:01<00:00, 65.13it/s] 82%|████████▏ | 82/100 [00:01<00:00, 65.32it/s] 89%|████████▉ | 89/100 [00:01<00:00, 65.53it/s] 96%|█████████▌| 96/100 [00:01<00:00, 65.56it/s]100%|██████████| 100/100 [00:01<00:00, 64.65it/s]
+2025-12-09 13:35:30,203 - WARNING - Number of graphs not multiple of batch size
+2025-12-09 13:35:30,204 - INFO - Initializing greedy search agent...
+2025-12-09 13:35:30,204 - INFO - Running search with 10 trials...
+  0%|          | 0/10 [00:00<?, ?it/s] 10%|█         | 1/10 [00:01<00:15,  1.73s/it] 30%|███       | 3/10 [00:01<00:08,  1.24s/it] 50%|█████     | 5/10 [00:03<00:05,  1.08s/it] 70%|███████   | 7/10 [00:03<00:02,  1.21it/s]100%|██████████| 10/10 [00:03<00:00,  2.57it/s]
+2025-12-09 13:36:23,159 - INFO - Total time: 54.59s (0m 54s)
+2025-12-09 13:36:23,160 - INFO - 
+Saving all pattern instances...
+2025-12-09 13:36:23,160 - INFO - ======================================================================
+2025-12-09 13:36:23,160 - INFO - SAVING AND VISUALIZING ALL PATTERN INSTANCES
+2025-12-09 13:36:23,160 - INFO - ======================================================================
+2025-12-09 13:36:23,160 - INFO - Agent.counts has 6 size categories
+2025-12-09 13:36:23,160 - INFO - Building representative pattern mapping for 17 patterns...
+2025-12-09 13:36:23,174 - INFO -   Mapped 17 representative patterns
+2025-12-09 13:36:23,174 - INFO - Size 3: 2 unique pattern types
+2025-12-09 13:36:23,175 - INFO -   size_3_rank_1: 6 instances
+2025-12-09 13:36:23,175 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,175 - INFO -   size_3_rank_2: 4 instances
+2025-12-09 13:36:23,175 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,175 - INFO - Size 4: 3 unique pattern types
+2025-12-09 13:36:23,175 - INFO -   size_4_rank_1: 5 instances
+2025-12-09 13:36:23,175 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,175 - INFO -   size_4_rank_2: 4 instances
+2025-12-09 13:36:23,175 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,175 - INFO -   size_4_rank_3: 1 instances
+2025-12-09 13:36:23,175 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,175 - INFO - Size 5: 6 unique pattern types
+2025-12-09 13:36:23,175 - INFO -   size_5_rank_1: 3 instances
+2025-12-09 13:36:23,175 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,176 - INFO -   size_5_rank_2: 2 instances
+2025-12-09 13:36:23,176 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,176 - INFO -   size_5_rank_3: 2 instances
+2025-12-09 13:36:23,176 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,176 - INFO - Size 6: 9 unique pattern types
+2025-12-09 13:36:23,176 - INFO -   size_6_rank_1: 2 instances
+2025-12-09 13:36:23,176 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,176 - INFO -   size_6_rank_2: 1 instances
+2025-12-09 13:36:23,176 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,176 - INFO -   size_6_rank_3: 1 instances
+2025-12-09 13:36:23,176 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,176 - INFO - Size 7: 10 unique pattern types
+2025-12-09 13:36:23,176 - INFO -   size_7_rank_1: 1 instances
+2025-12-09 13:36:23,176 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,176 - INFO -   size_7_rank_2: 1 instances
+2025-12-09 13:36:23,176 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,176 - INFO -   size_7_rank_3: 1 instances
+2025-12-09 13:36:23,176 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,176 - INFO - Size 8: 10 unique pattern types
+2025-12-09 13:36:23,176 - INFO -   size_8_rank_1: 1 instances
+2025-12-09 13:36:23,177 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,177 - INFO -   size_8_rank_2: 1 instances
+2025-12-09 13:36:23,177 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,177 - INFO -   size_8_rank_3: 1 instances
+2025-12-09 13:36:23,177 - INFO -     Mode: Representatives will be visualized directly in plots/cluster/ (no subdirectories)
+2025-12-09 13:36:23,178 - INFO - Ensured directory exists: plots
+2025-12-09 13:36:23,178 - INFO - Ensured directory exists: plots/cluster
+2025-12-09 13:36:23,178 - INFO - Ensured directory exists: results
+2025-12-09 13:36:23,178 - INFO - Saving to: results/patterns_all_instances_all_instances.pkl
+2025-12-09 13:36:23,179 - INFO - ✓ PKL file created successfully (21.6 KB)
+2025-12-09 13:36:23,179 - INFO - ======================================================================
+2025-12-09 13:36:23,179 - INFO - ✓ COMPLETE
+2025-12-09 13:36:23,179 - INFO - ======================================================================
+2025-12-09 13:36:23,179 - INFO - PKL file: results/patterns_all_instances_all_instances.pkl
+2025-12-09 13:36:23,179 - INFO -   Pattern types: 17
+2025-12-09 13:36:23,179 - INFO -   Total discoveries: 37
+2025-12-09 13:36:23,179 - INFO -   Unique instances: 37
+2025-12-09 13:36:23,179 - INFO -   Duplicates removed: 0
+2025-12-09 13:36:23,179 - INFO -   Duplication rate: 0.0%
+2025-12-09 13:36:23,179 - INFO - HTML visualizations: plots/cluster/
+2025-12-09 13:36:23,179 - INFO -   Successfully created: 0 files
+2025-12-09 13:36:23,179 - INFO - ======================================================================
+2025-12-09 13:36:23,179 - INFO - ✓ All instances saved to: results/patterns_all_instances_all_instances.pkl
+2025-12-09 13:36:23,180 - INFO - 
+Visualizing representative patterns directly in plots/cluster/...
+2025-12-09 13:36:23,180 - INFO - Processing directed graph with 3 nodes and 4 edges
+2025-12-09 13:36:23,180 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,190 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,190 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,190 - INFO - Graph data validation passed
+2025-12-09 13:36:23,190 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,198 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_3-1_nodes-road_intersection_edges-road_connection_anchored_very-dense_interactive.html
+2025-12-09 13:36:23,198 - INFO - New graph size 3 encountered
+2025-12-09 13:36:23,198 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,199 - INFO - Processing directed graph with 3 nodes and 4 edges
+2025-12-09 13:36:23,199 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,202 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,202 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,202 - INFO - Graph data validation passed
+2025-12-09 13:36:23,202 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,204 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_3-1_nodes-road_intersection_edges-road_connection_anchored_very-dense_interactive.html
+2025-12-09 13:36:23,204 - INFO - Graph size 3 has 1 occurrences
+2025-12-09 13:36:23,204 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,204 - INFO - Processing directed graph with 4 nodes and 6 edges
+2025-12-09 13:36:23,204 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,208 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,208 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,208 - INFO - Graph data validation passed
+2025-12-09 13:36:23,208 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,215 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_4-1_nodes-road_intersection_edges-road_connection_anchored_dense_interactive.html
+2025-12-09 13:36:23,215 - INFO - New graph size 4 encountered
+2025-12-09 13:36:23,215 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,215 - INFO - Processing directed graph with 4 nodes and 6 edges
+2025-12-09 13:36:23,215 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,218 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,218 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,219 - INFO - Graph data validation passed
+2025-12-09 13:36:23,219 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,221 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_4-1_nodes-road_intersection_edges-road_connection_anchored_dense_interactive.html
+2025-12-09 13:36:23,221 - INFO - Graph size 4 has 1 occurrences
+2025-12-09 13:36:23,221 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,221 - INFO - Processing directed graph with 4 nodes and 6 edges
+2025-12-09 13:36:23,221 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,224 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,224 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,224 - INFO - Graph data validation passed
+2025-12-09 13:36:23,224 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,227 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_4-2_nodes-road_intersection_edges-road_connection_anchored_dense_interactive.html
+2025-12-09 13:36:23,227 - INFO - Graph size 4 has 2 occurrences
+2025-12-09 13:36:23,227 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,227 - INFO - Processing directed graph with 5 nodes and 8 edges
+2025-12-09 13:36:23,227 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,231 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,231 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,231 - INFO - Graph data validation passed
+2025-12-09 13:36:23,231 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,234 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_5-1_nodes-road_intersection_edges-road_connection_anchored_dense_interactive.html
+2025-12-09 13:36:23,234 - INFO - New graph size 5 encountered
+2025-12-09 13:36:23,234 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,235 - INFO - Processing directed graph with 5 nodes and 8 edges
+2025-12-09 13:36:23,235 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,238 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,238 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,238 - INFO - Graph data validation passed
+2025-12-09 13:36:23,238 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,241 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_5-1_nodes-road_intersection_edges-road_connection_anchored_dense_interactive.html
+2025-12-09 13:36:23,241 - INFO - Graph size 5 has 1 occurrences
+2025-12-09 13:36:23,241 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,241 - INFO - Processing directed graph with 5 nodes and 8 edges
+2025-12-09 13:36:23,241 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,244 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,245 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,245 - INFO - Graph data validation passed
+2025-12-09 13:36:23,245 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,248 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_5-2_nodes-road_intersection_edges-road_connection_anchored_dense_interactive.html
+2025-12-09 13:36:23,248 - INFO - Graph size 5 has 2 occurrences
+2025-12-09 13:36:23,248 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,248 - INFO - Processing directed graph with 6 nodes and 10 edges
+2025-12-09 13:36:23,248 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,252 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,252 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,252 - INFO - Graph data validation passed
+2025-12-09 13:36:23,252 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,255 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_6-1_nodes-road_intersection_edges-road_connection_anchored_dense_interactive.html
+2025-12-09 13:36:23,255 - INFO - New graph size 6 encountered
+2025-12-09 13:36:23,255 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,255 - INFO - Processing directed graph with 6 nodes and 10 edges
+2025-12-09 13:36:23,255 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,259 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,259 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,259 - INFO - Graph data validation passed
+2025-12-09 13:36:23,259 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,262 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_6-1_nodes-road_intersection_edges-road_connection_anchored_dense_interactive.html
+2025-12-09 13:36:23,262 - INFO - Graph size 6 has 1 occurrences
+2025-12-09 13:36:23,262 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,262 - INFO - Processing directed graph with 6 nodes and 10 edges
+2025-12-09 13:36:23,262 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,266 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,266 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,266 - INFO - Graph data validation passed
+2025-12-09 13:36:23,266 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,269 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_6-2_nodes-road_intersection_edges-road_connection_anchored_dense_interactive.html
+2025-12-09 13:36:23,269 - INFO - Graph size 6 has 2 occurrences
+2025-12-09 13:36:23,269 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,269 - INFO - Processing directed graph with 7 nodes and 12 edges
+2025-12-09 13:36:23,269 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,273 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,273 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,273 - INFO - Graph data validation passed
+2025-12-09 13:36:23,273 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,276 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_7-1_nodes-road_intersection_edges-road_connection_anchored_sparse_interactive.html
+2025-12-09 13:36:23,276 - INFO - New graph size 7 encountered
+2025-12-09 13:36:23,276 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,276 - INFO - Processing directed graph with 7 nodes and 12 edges
+2025-12-09 13:36:23,276 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,280 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,280 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,280 - INFO - Graph data validation passed
+2025-12-09 13:36:23,280 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,283 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_7-1_nodes-road_intersection_edges-road_connection_anchored_sparse_interactive.html
+2025-12-09 13:36:23,284 - INFO - Graph size 7 has 1 occurrences
+2025-12-09 13:36:23,284 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,284 - INFO - Processing directed graph with 7 nodes and 12 edges
+2025-12-09 13:36:23,284 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,287 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,287 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,287 - INFO - Graph data validation passed
+2025-12-09 13:36:23,287 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,290 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_7-2_nodes-road_intersection_edges-road_connection_anchored_sparse_interactive.html
+2025-12-09 13:36:23,290 - INFO - Graph size 7 has 2 occurrences
+2025-12-09 13:36:23,291 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,291 - INFO - Processing directed graph with 8 nodes and 14 edges
+2025-12-09 13:36:23,291 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,294 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,294 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,294 - INFO - Graph data validation passed
+2025-12-09 13:36:23,294 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,298 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_8-1_nodes-road_intersection_edges-road_connection_anchored_sparse_interactive.html
+2025-12-09 13:36:23,298 - INFO - New graph size 8 encountered
+2025-12-09 13:36:23,298 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,298 - INFO - Processing directed graph with 8 nodes and 14 edges
+2025-12-09 13:36:23,299 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,302 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,302 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,302 - INFO - Graph data validation passed
+2025-12-09 13:36:23,302 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,306 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_8-1_nodes-road_intersection_edges-road_connection_anchored_sparse_interactive.html
+2025-12-09 13:36:23,306 - INFO - Graph size 8 has 1 occurrences
+2025-12-09 13:36:23,306 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,306 - INFO - Processing directed graph with 8 nodes and 14 edges
+2025-12-09 13:36:23,306 - INFO - Extracting graph data from NetworkX object...
+2025-12-09 13:36:23,309 - INFO - Graph data extraction completed successfully
+2025-12-09 13:36:23,310 - INFO - Validating extracted graph data...
+2025-12-09 13:36:23,310 - INFO - Graph data validation passed
+2025-12-09 13:36:23,310 - INFO - Generating HTML visualization...
+2025-12-09 13:36:23,313 - INFO - HTML visualization created successfully: /app/plots/cluster/dir_8-2_nodes-road_intersection_edges-road_connection_anchored_sparse_interactive.html
+2025-12-09 13:36:23,314 - INFO - Graph size 8 has 2 occurrences
+2025-12-09 13:36:23,314 - INFO - Interactive graph visualization completed successfully
+2025-12-09 13:36:23,314 - INFO - ✓ Visualized 17/17 representative patterns
+2025-12-09 13:36:23,314 - INFO - Ensured directory exists: plots
+2025-12-09 13:36:23,314 - INFO - Ensured directory exists: plots/cluster
+2025-12-09 13:36:23,314 - INFO - Ensured directory exists: results
+2025-12-09 13:36:23,314 - INFO - 
+Saving representative patterns to: results/patterns_all_instances.pkl
+2025-12-09 13:36:23,315 - INFO - ✓ Representatives saved (10.9 KB)
+2025-12-09 13:36:23,318 - INFO - ✓ JSON version saved to: results/patterns_all_instances.json
+2025-12-09 13:36:23,324 - INFO - 
+✓ Pattern mining complete!
+RUNTIME=73.23
+MEMORY=26816
