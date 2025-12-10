@@ -13,3 +13,5 @@ orca/
 core
 deepsnap-experimental/
 venv/
+graph.pkl
+*.pkl
