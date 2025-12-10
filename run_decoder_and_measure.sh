@@ -49,7 +49,7 @@ with open(OUT_PATH, "rb") as f:
     patterns = pickle.load(f)
 
 total_motifs = len(patterns)
-unique_types = len(set(type(p) for p in patterns))
+
 
 # Count patterns by size
 sizes = {}
@@ -62,7 +62,6 @@ print(f"Dataset: {DATASET}")
 print(f"Runtime (s): {RUNTIME}")
 print(f"Peak Memory (MB): {PEAK_MEM}")
 print(f"Total motifs found: {total_motifs}")
-print(f"Unique motif types: {unique_types}")
 print(f"Pattern counts by size: {sizes}")
 print("--------------------------\n")
 EOF
